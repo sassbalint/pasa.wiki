@@ -3,21 +3,25 @@ suli wiki oldala, tudásbázisa! :)
 
 # Tartalom
 
-    leendő elsősöknek
-    évfolyamok feladatai
-    tanév eseményei
-    reggeli ima
-    iskolamise
-    levelezőlista
-    alapítvány 
+    LINK:{leendő elsősöknek}
+    LINK:{évfolyamok feladatai}
+    LINK:{tanév eseményei}
+    LINK:{reggeli ima}
+    LINK:{iskolamise}
+    LINK:{levelezőlista}
+    LINK:{alapítvány}
 
-kérdések
+LINK:{kérdések}
 
 # Küldetés
 
-Itt fogjuk gyűjtögetni az infókat a Pannonia Sacra suliról, elsősorban abból a célból, hogy megismertessük az iskola szokásait, hagyományait az új családokkal.
+Itt fogjuk gyűjtögetni az infókat a
+[Pannonia Sacra suliról](http://pannoniasacra.hu),
+elsősorban abból a célból, hogy megismertessük
+az iskola szokásait, hagyományait az új családokkal.
 
-A sulis közösség minden tagját biztatjuk, hogy bővítse, javítsa ezt a "tudásbázist".
+A sulis közösség minden tagját biztatjuk,
+hogy bővítse, javítsa ezt a "tudásbázist".
 
 Start: 2018.09.25.
 
@@ -25,21 +29,21 @@ Start: 2018.09.25.
 
 Szerkesztéshez kéretik:
 
-    regisztrálni vezeteknev.keresztnev azonosítóval;
-    létrehozni egy egyszerű bemutatkozó oldalt, ilyesmit: user:sass.balint;
-    betartani a szerkesztési szabályokat. 
+    regisztrálni ide a [github-ra](https://github.com/join);
+    felírni magunkat a LINK:{szerkesztők} oldalra (vö: user:sass.balint);
+    betartani a LINK:{szerkesztési szabályok}at. 
 
-A szerkesztést gyakorolni a homokozóban lehet.
-
-friss szerkesztések
+[korábbi szerkesztések](https://github.com/sassbalint/pasa/wiki/_history)
 
 # TODO
 
     XXX B. Kati néni-féle anyag (nyilvános lehet?)
     XXX elsőáldozás cucc
     XXX ballagás cucc
-    XXX néphagyományok, háromkirály-járás stb. évfolyamok feladataihoz
+    XXX néphagyományok, háromkirály-járás stb. LINK:{évfolyamok feladatai}hoz
     XXX projektnapok rendszere, mi helyett mi van, mi kötelező, mi nem
-    XXX házirend, együttműködési nyilatkozat -- alkalmas helyre linkelni!
+    XXX [házirend](http://www.pannoniasacra.hu/media/Hazirend2013.pdf,
+[együttműködési nyilatkozat](http://www.pannoniasacra.hu/doksik/egyuttmuk.pdf)
+-- alkalmas helyre linkelni!
     XXX esetleg GYIK az SzMK-n sokadszor elhangzó, nagy múltra visszatekintő kérdésekből :) 
 

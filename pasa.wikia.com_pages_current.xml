@@ -1,0 +1,2451 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.10/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.10/ http://www.mediawiki.org/xml/export-0.10.xsd" version="0.10" xml:lang="en">
+  <siteinfo>
+    <sitename>PaSa Wiki</sitename>
+    <dbname>pasa</dbname>
+    <base>http:///geo-db-g-slave.query.consul/wiki/PaSa_Wiki</base>
+    <generator>MediaWiki 1.19.24</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">PaSa Wiki</namespace>
+      <namespace key="5" case="first-letter">PaSa Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>PaSa Wiki:Copyrights</title>
+    <ns>4</ns>
+    <id>1</id>
+    <revision>
+      <id>1</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="398">Except where otherwise specified, the text on FANDOM sites is licensed under the Creative Commons Attribution-Share Alike License 3.0 (Unported) (CC-BY-SA). 
+
+* [http://creativecommons.org/licenses/by-sa/3.0/ Read the license summary]
+* [http://creativecommons.org/licenses/by-sa/3.0/legalcode Read the full legal code of the license].
+
+Please see [[w:Wikia:Licensing|Wikia:Licensing]] for details.</text>
+      <sha1>8x912i1zbtybg5bx23ra0z3v9idg6s4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Category:Browse</title>
+    <ns>14</ns>
+    <id>2</id>
+    <revision>
+      <id>2</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="112">The main category for this community. A full list of existing categories can be found at [[Special:Categories]].</text>
+      <sha1>5ig3lakvg79nu0pewgho0gy54c6bvxc</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>PaSa Wiki</title>
+    <ns>0</ns>
+    <id>3</id>
+    <revision>
+      <id>143</id>
+      <parentid>140</parentid>
+      <timestamp>2018-09-25T23:25:39Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="1027">&lt;mainpage-leftcolumn-start /&gt;
+
+==Tartalom==
+* [[leendő-elsősöknek]]
+* [[évfolyamok-feladatai]]
+* [[tanév eseményei|tanév-eseményei]]
+* [[reggeli-ima]]
+* [[iskolamise]]
+* [[levelezőlista]]
+* [[alapítvány]]
+
+==Küldetés==
+Itt fogjuk gyűjtögetni az infókat a [http://pannoniasacra.hu '''Pannonia Sacra suliról'''], elsősorban abból a célból, hogy megismertessük az új családokat az iskola szokásaival, hagyományaival.
+
+A sulis közösség minden tagját biztatjuk, hogy bővítse, javítsa ezt a &quot;tudásbázist&quot;.
+
+==Szerkesztés==
+Szerkesztéshez kéretik:
+# regisztrálni &lt;code&gt;vezeteknev.keresztnev&lt;/code&gt; azonosítóval;
+# létrehozni egy egyszerű bemutatkozó oldalt, ilyesmit: [[user:sass.balint]];
+# betartani a [[szerkesztési-szabályok]]at.
+
+Start: 2018.09.25.
+
+[[szerkesztések]]
+&lt;mainpage-endcolumn /&gt;
+
+&lt;mainpage-rightcolumn-start /&gt;
+
+&lt;!-- Photos and videos are a great way to add visuals to your wiki. Add one below!
+
+[[File:Placeholder|298px]] --&gt;
+
+&lt;mainpage-endcolumn /&gt;
+[[Category:Browse]]</text>
+      <sha1>tkl24mb18t4nf34cxm1np4ccvfndujw</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:PD</title>
+    <ns>10</ns>
+    <id>4</id>
+    <revision>
+      <id>4</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="201">&lt;div class=&quot;color2&quot; id=&quot;c-fairuse&quot; style=&quot;width:90%; margin:0 auto; padding:10px; border:1px solid #A8ACA8;&quot;&gt;
+'''''This file is in the public domain'''''
+&lt;/div&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>g8mloy93d3el2a56qw883olbaaytr79</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Fairuse</title>
+    <ns>10</ns>
+    <id>5</id>
+    <revision>
+      <id>5</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="270">&lt;div class=&quot;color2&quot; id=&quot;c-fairuse&quot; style=&quot;width:90%; margin:0 auto; padding:10px; border:1px solid #A8ACA8;&quot;&gt;
+'''''This file  is copyrighted. It will be used in a way that qualifies as fair use under US copyright law.'''''
+&lt;/div&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>kwz01imtg9h8cxowpjryt5fjl5po8ae</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>PaSa Wiki:About</title>
+    <ns>4</ns>
+    <id>6</id>
+    <revision>
+      <id>6</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>that part makes no sense anymore</comment>
+      <text xml:space="preserve" bytes="174">''This page is used to tell visitors all about {{SITENAME}}.''
+
+''Click the &quot;edit this page&quot; link (above) to start this page and to tell people what this wiki is all about.''</text>
+      <sha1>d7273ekthsbbt0kyztu820ms1r3h0on</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:Default</title>
+    <ns>2</ns>
+    <id>7</id>
+    <revision>
+      <id>7</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="233">This account was used by '''[[w:c:www:About|Wikia]]''' to import the starter content to this wiki in an automated way (some templates, MediaWiki messages, and other essentials). 
+
+* ''[[Special:Contributions/Default|Contributions]]''</text>
+      <sha1>of1pv0q1jhlk5ty9fatqsksa0reqmfy</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:MediaWiki default</title>
+    <ns>2</ns>
+    <id>8</id>
+    <revision>
+      <id>8</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>simplify</comment>
+      <text xml:space="preserve" bytes="464">This account is used by Wikia Staff when they run the maintenance script &lt;code&gt;rebuildMessages.php&lt;/code&gt;. This updates or rebuilds the interface messages to be the same as the MediaWiki default on the Central Wikia wiki.
+
+This account is not a bot and cannot be blocked. If there is a problem with the text of the default messages, please inform the [[Wikia:Community Team|Community Support Team]].
+
+* ''[[Special:Contributions/MediaWiki default|Contributions]]''</text>
+      <sha1>gmyjk94p2cwrthgpvffkyupzvcr0n41</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Category:Templates</title>
+    <ns>14</ns>
+    <id>9</id>
+    <revision>
+      <id>9</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="190">This is the base category for '''templates'''. Templates should be placed in appropriate subcategories.
+
+See [[Project:Templates]] for collated information on templates.
+
+[[Category:Browse]]</text>
+      <sha1>nx87w1iodeej4r9bg2psirgo3vly5yi</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:Edit page script</title>
+    <ns>2</ns>
+    <id>10</id>
+    <revision>
+      <id>10</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="338">The '''Edit page script''' account is used by Wikia Staff to make automated edits across multiple pages or multiple wikis.
+
+If there is a problem with the content of any pages edited by this script, please inform the [[Wikia:Community Team|Community Team]].
+
+* ''[[Special:Contributions/Edit page script|Edit page script contributions]]''</text>
+      <sha1>or5m76lk8c9vyosfaq46s6520myvkng</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:Maintenance script</title>
+    <ns>2</ns>
+    <id>11</id>
+    <revision>
+      <id>11</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="500">The '''Maintenance script''' account is used by [[Help:Community Team|Wikia Staff]] or [[Help:SpamTaskForce|VSTF]] to make automated deletions across multiple pages or multiple wikis.
+
+If you feel the script deleted a page it should not have deleted, any [[Special:ListAdmins|admin]] on this wiki can undelete that page. Please inform the [[Wikia:Community Team|Community Team]] about any problems with this script.
+
+* ''[[Special:Contributions/Maintenance_script|Maintenance script contributions]]''</text>
+      <sha1>nffsx6w5db5f0jrp1kpjvuzapf1si1j</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Permission</title>
+    <ns>10</ns>
+    <id>12</id>
+    <revision>
+      <id>12</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="248">&lt;div class=&quot;color2&quot; id=&quot;c-fairuse&quot; style=&quot;width:90%; margin:0 auto; padding:10px; border:1px solid #A8ACA8;&quot;&gt;
+'''''This file is copyrighted. The copyright holder has given permission for its use.'''''
+&lt;/div&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>65a8iyjax8sy29ukaqs4jcz5j293rrf</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Self</title>
+    <ns>10</ns>
+    <id>13</id>
+    <revision>
+      <id>13</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="221">&lt;div class=&quot;color2&quot; id=&quot;c-fairuse&quot; style=&quot;width:90%; margin:0 auto; padding:10px; border:1px solid #A8ACA8;&quot;&gt;
+'''''This file was uploaded by the photographer or author.'''''
+&lt;/div&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>lf83v50vvx1nwnupqkve85oo992y9by</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>PaSa Wiki:Templates</title>
+    <ns>4</ns>
+    <id>14</id>
+    <revision>
+      <id>14</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <text xml:space="preserve" bytes="2471">There are many '''templates''' in use in {{SITENAME}}; these are only a subset, representing some of the most important and commonly used ones. If you feel that a template belongs on this page, do not hesitate to add it.
+* [[:Category:Templates]] should cover all templates in the wiki.
+* The Template namespace (found from [[Special:AllPages]]) always has all templates in the wiki, sorted alphanumerically.
+
+== What are templates? ==
+Wiki templates provide a means to insert the same content over and over in different (or the same) pages. This saves editors the hassle of duplicating the same text again and again, and also helps ensure consistency.
+
+Templates are generally shown with the format required to use the template (e.g. &lt;code&gt;{{t|delete}}&lt;/code&gt;). Clicking the template name takes you to the template's page, where you can see what it looks like and how it is used.
+
+'''Detailed instructions on the usage of each template should exist on:'''
+# '''a subpage using {{t|documentation}}'''; or
+# the template page itself (inside &quot;noinclude&quot; tags); or
+# the template's talk page.
+
+For more information on templates, see [[Help:Templates]].
+
+== Article management templates ==
+=== Nominate an article for deletion ===
+{{t|delete}}
+* Add this to an article to nominate it for deletion. It will add the article to [[:Category:Candidates for deletion]].
+
+=== Disambiguation articles ===
+{{t|disambig}}
+* If you have several articles that have similar or identical names, you may wish to create a &quot;disambiguation&quot; page at the main article name, with the articles taking an extra phrase in brackets afterwards. For example:
+: '''The Prince''' &lt;-- disambiguation page, with links to:
+:: The Prince (frog)
+:: The Prince (human)
+* Using {{t|disambig}} marks an article as a disambiguation page by adding a banner to the article and categorizing it under [[:Category:Disambiguations]]. Add links to the various articles under the banner.
+* For more information, see [[Help:Disambiguation]].
+
+== General wiki templates ==
+
+=== T is for template ===
+{{t|t|template}}
+* This template allows you to show example template code (with a link to the templates) without using the template itself. It is used extensively on this page.
+
+== Where you may find more templates ==
+* [[w:c:templates|Templates Wiki]]
+* Wikipedia; may be copied with the proper acknowledgment, but some need tweaking to work properly on Wikia, so use a Wikia version if possible.
+
+[[Category:Templates| ]]</text>
+      <sha1>5tcvfj29r8ift6vm916xvbicion31m1</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:Avatar</title>
+    <ns>2</ns>
+    <id>15</id>
+    <revision>
+      <id>15</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>initial content</comment>
+      <text xml:space="preserve" bytes="17">{{w:User:Avatar}}</text>
+      <sha1>49t6bl2rahj9nuum2m37xrgu52ao2i8</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Cc-by-sa-3.0</title>
+    <ns>10</ns>
+    <id>16</id>
+    <revision>
+      <id>16</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>https</comment>
+      <text xml:space="preserve" bytes="723">{| class=&quot;color2&quot; id=&quot;c-fairuse&quot; style=&quot;width:90%; margin:0 auto; padding:10px; border:2px solid #88A;&quot;
+|-
+| align=&quot;center&quot; |https://images.wikia.com/messaging/images//thumb/7/79/CC_some_rights_reserved.svg/90px-CC_some_rights_reserved.svg.png&lt;br /&gt;https://images.wikia.com/messaging/images//thumb/1/11/Cc-by_new_white.svg/24px-Cc-by_new_white.svg.png https://images.wikia.com/messaging/images//thumb/d/df/Cc-sa_white.svg/24px-Cc-sa_white.svg.png
+| '''''This work is licensed under the Creative Commons [https://creativecommons.org/licenses/by-sa/3.0/ &lt;span style=&quot;color:#002bb8;&quot;&gt;Attribution-ShareAlike 3.0&lt;/span&gt;] License.&lt;br /&gt;{{#if:{{{1|}}}|&lt;br /&gt;Attribution: {{{1|}}}}}'''''
+|}&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>8c2bbwsfec0rqjhuxv9vgpruhw9bo14</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:Kirkburn</title>
+    <ns>2</ns>
+    <id>17</id>
+    <revision>
+      <id>17</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>Moving comments to [[w:Central Wikia]].</comment>
+      <text xml:space="preserve" bytes="24">{{:w:User:Kirkburn/Who}}</text>
+      <sha1>7zrmkhq9gvf1e11uou3hupc2frglebv</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Documentation</title>
+    <ns>10</ns>
+    <id>18</id>
+    <revision>
+      <id>18</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="778">&lt;includeonly&gt;{| class=&quot;article-table&quot; style=&quot;width:100%;&quot; role=&quot;complementary&quot;
+|- style=&quot;font-size:18px;&quot;
+! style=&quot;padding:0px;&quot; | &lt;div style=&quot;width:100%; padding:3px 0px; text-align:center;&quot; class=&quot;color1&quot;&gt;Template documentation&lt;/div&gt;
+|-
+| ''Note: portions of the template sample may not be visible without values provided.''
+|-
+| View or edit [[Template:{{PAGENAMEE}}/doc|this documentation]]. ([[Template:Documentation|About template documentation]])
+|-
+| Editors can experiment in this template's [{{fullurl:{{FULLPAGENAMEE}}/Draft|action=edit}} sandbox] and [{{fullurl:{{FULLPAGENAMEE}}/testcases}} test case] pages.
+|}
+&lt;div style=&quot;margin:0 1em;&quot;&gt;
+{{{{{1|{{PAGENAME}}/doc}}}}}&lt;/div&gt;&lt;/includeonly&gt;&lt;noinclude&gt;{{Documentation}}[[Category:Template documentation| ]]&lt;/noinclude&gt;</text>
+      <sha1>tdl6cc52xvlx3x9ubwx9k7l7brds8fb</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Category:Template documentation</title>
+    <ns>14</ns>
+    <id>19</id>
+    <revision>
+      <id>19</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>Tweaking category listing and converting idealism to realism for the target market</comment>
+      <text xml:space="preserve" bytes="156">This category should contain all '''template documentation pages'''. See [[Template:Documentation]] for more details.
+
+[[Category:Templates| Documentation]]</text>
+      <sha1>hhrr5ltyz96ebw3x0pwu6064duhdnkp</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Documentation/doc</title>
+    <ns>10</ns>
+    <id>20</id>
+    <revision>
+      <id>20</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="2023">==Description==
+This template is used to insert descriptions on template pages.
+
+==Syntax==
+Add &lt;code&gt;&lt;nowiki&gt;&lt;noinclude&gt;&lt;/nowiki&gt;{{t|documentation}}&lt;nowiki&gt;&lt;/noinclude&gt;&lt;/nowiki&gt;&lt;/code&gt; at the end of the template page.
+
+Add &lt;code&gt;&lt;nowiki&gt;&lt;noinclude&gt;&lt;/nowiki&gt;{{t|documentation|documentation page}}&lt;nowiki&gt;&lt;/noinclude&gt;&lt;/nowiki&gt;&lt;/code&gt; to transclude an alternative page from the /doc subpage.
+
+==Usage==
+
+===On the Template page===
+This is the normal format when used:
+
+&lt;pre&gt;
+TEMPLATE CODE&lt;includeonly&gt;Any categories to be inserted into articles by the template&lt;/includeonly&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;
+&lt;/pre&gt;
+
+''If your template is not a completed div or table, you may need to close the tags just before &lt;code&gt;&lt;nowiki&gt;{{documentation}}&lt;/nowiki&gt;&lt;/code&gt; is inserted (within the noinclude tags).''
+
+''A line break right before &lt;code&gt;&lt;nowiki&gt;{{documentation}}&lt;/nowiki&gt;&lt;/code&gt; can also be useful as it helps prevent the documentation template &quot;running into&quot; previous code.''
+
+===On the documentation page===
+The documentation page is usually located on the /doc subpage for a template, but a different page can be specified with the first parameter of the template (see [[#Syntax|Syntax]]).
+
+Normally, you will want to write something like the following on the documentation page:
+
+&lt;pre&gt;
+==Description==
+This template is used to do something.
+
+==Syntax==
+Type &lt;code&gt;{{t|templatename}}&lt;/code&gt; somewhere.
+
+==Samples==
+&lt;code&gt;&amp;lt;nowiki&gt;{{templatename|input}}&amp;lt;/nowiki&gt;&lt;/code&gt; 
+
+results in...
+
+{{templatename|input}}
+
+&lt;includeonly&gt;Any categories for the template itself&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;
+&lt;/pre&gt;
+
+Use any or all of the above description/syntax/sample output sections. You may also want to add &quot;see also&quot; or other sections.
+
+Note that the above example also uses the [[Template:T]] and [[Template:T/piece]] templates.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>0asqkoffvtsszcezyfm9tcgvcvviy3x</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:T/doc</title>
+    <ns>10</ns>
+    <id>21</id>
+    <revision>
+      <id>21</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="673">;Description
+:A template link with a variable number of example parameters (0-20), which can be used to show example inputs.
+:Utilises [[Template:T/piece]].
+;Syntax
+:{{t|t|parameter1|parameter2|parameter3|parameter4|...|parameter20}}
+;Sample code
+:&lt;code&gt;&lt;nowiki&gt;{{t|infobox}}&lt;/nowiki&gt;&lt;/code&gt; gives...
+:{{t|Infobox character}}
+:&lt;code&gt;&lt;nowiki&gt;{{t|Infobox character|Item1|Item2|Item3|Item4|Item5|...}}&lt;/nowiki&gt;&lt;/code&gt; gives...
+:{{t|Infobox character|Item1|Item2|Item3|Item4|Item5|...}}
+;See also
+:[[w:c:wow:Template:T|Template:T]] on WoWWiki
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>h2qd8tcyv1ontnq82yko8a8okkr40yo</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:T/piece/doc</title>
+    <ns>10</ns>
+    <id>22</id>
+    <revision>
+      <id>22</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="294">;Description
+:Parameter piece for {{t|t}}, controls styling/showing of parameter fragments.
+;See also
+:[[w:c:wow:Template:T/piece|Template:T/piece]] on WoWWiki
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>otrzijc9s23bxspyvwcwr9qkd23utjd</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Fairuse/doc</title>
+    <ns>10</ns>
+    <id>23</id>
+    <revision>
+      <id>23</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="270">;Description
+:This template is used to mark images as fair use.
+;Syntax
+:Type &lt;code&gt;{{t|fairuse}}&lt;/code&gt; on the image information page.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>pt19oag3drdc7wx8k79hwqtpi2f8bxz</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Permission/doc</title>
+    <ns>10</ns>
+    <id>24</id>
+    <revision>
+      <id>24</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="341">;Description
+:This template is used to mark images as being copyrighted, but the copyright holder has given permission for its use.
+;Syntax
+:Type &lt;code&gt;{{t|permission}}&lt;/code&gt; on the image information page.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>pbnt6x3645efifp9jzn3efnyu82nhcv</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Self/doc</title>
+    <ns>10</ns>
+    <id>25</id>
+    <revision>
+      <id>25</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="309">;Description
+:This template is used to mark images as having been uploaded by the photographer or author.
+;Syntax
+:Type &lt;code&gt;{{t|self}}&lt;/code&gt; on the image information page.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>135dq46ihrkcwpoyai852cxqf2dbsc0</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Cc-by-sa-3.0/doc</title>
+    <ns>10</ns>
+    <id>26</id>
+    <revision>
+      <id>26</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="441">;Description
+:This template is used to mark images with the [http://creativecommons.org/licenses/by-sa/3.0/ CC-BY-SA-3.0] license.
+;Syntax
+:Type &lt;code&gt;{{t|cc-by-sa-3.0|attribution details}}&lt;/code&gt; on the image information page.
+:Replace &quot;&lt;code&gt;attribution details&lt;/code&gt;&quot; with information about the source.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>hrfq26c3oykd4efvfnfqeg00ydloewz</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:PD/doc</title>
+    <ns>10</ns>
+    <id>27</id>
+    <revision>
+      <id>27</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="283">;Description
+:This template is used to mark images as being in the public domain.
+;Syntax
+:Type &lt;code&gt;{{t|PD}}&lt;/code&gt; on the image information page.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>dabi1zsu7bc04rxxfp4xyg8we0ldliq</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:CreateWiki script</title>
+    <ns>2</ns>
+    <id>28</id>
+    <revision>
+      <id>28</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>add info since this is now on the home page of all new wikis</comment>
+      <text xml:space="preserve" bytes="161">The '''CreateWiki script''' sets up pages on newly [[w:special:createwiki|created wikis]]. For [[help:contents|help]], you can [[Special:Contact|contact Wikia]].</text>
+      <sha1>5lc03nsu8f432u8tf169f79aeb5flzl</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Recent posts</title>
+    <ns>502</ns>
+    <id>29</id>
+    <revision>
+      <id>29</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>Blog listing page created.</comment>
+      <text xml:space="preserve" bytes="130">&lt;bloglist summary=&quot;true&quot; timestamp=&quot;true&quot; count=50&gt;
+&lt;title&gt;Recent posts&lt;/title&gt;
+&lt;type&gt;plain&lt;/type&gt;
+&lt;order&gt;date&lt;/order&gt;
+&lt;/bloglist&gt;</text>
+      <sha1>loh1m27hln5mi35oc3rjjp2emdxoxu7</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>File:Example.jpg</title>
+    <ns>6</ns>
+    <id>30</id>
+    <revision>
+      <id>30</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>[[Category:Images]]</comment>
+      <text xml:space="preserve" bytes="130">Cropped and resized from [[Commons:Image:LotusBud0048a.jpg]]
+
+*Photographer: [[Commons:User:Fg2|Fg2]]
+
+{{PD}}
+
+[[Category:Images]]</text>
+      <sha1>avvqjdicgoj3yc55s2yebigpcgvfh5i</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:TimmyQuivy</title>
+    <ns>2</ns>
+    <id>31</id>
+    <revision>
+      <id>31</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>FANDOMbot moved page [[User:DaNASCAT]] to [[User:TimmyQuivy]]: Automatically moved page while renaming the user &quot;[[User:DaNASCAT|DaNASCAT]]&quot; to &quot;[[User:TimmyQuivy|TimmyQuivy]]&quot;</comment>
+      <text xml:space="preserve" bytes="24">{{wikia::User:DaNASCAT}}</text>
+      <sha1>qppqdl1wkyuzsydqxxp231qa2a5otkz</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:Semanticdrifter</title>
+    <ns>2</ns>
+    <id>32</id>
+    <revision>
+      <id>32</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="30">{{Wikia:User:Semanticdrifter}}</text>
+      <sha1>tb2eqc2hjvju5yxqk8pt09qtu7ktb0v</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:Wikia Video Library</title>
+    <ns>2</ns>
+    <id>33</id>
+    <revision>
+      <id>33</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>Created page with &quot;This account is used by Wikia Staff when they add videos to Wikia from our content partners. If there are any problems with this account on your wiki, please inform the [[Wikia:C...&quot;</comment>
+      <text xml:space="preserve" bytes="217">This account is used by Wikia Staff when they add videos to Wikia from our content partners. If there are any problems with this account on your wiki, please inform the [[Wikia:Community Team|Community Support Team]].</text>
+      <sha1>b94oayl56pdkciz6n7t7uutudd306ao</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:BertH</title>
+    <ns>2</ns>
+    <id>34</id>
+    <revision>
+      <id>34</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>Created page with &quot;{{Wikia:User:BertH}}&quot;</comment>
+      <text xml:space="preserve" bytes="20">{{Wikia:User:BertH}}</text>
+      <sha1>t3dt5ytlxy838an3w1o86joidsjxz2f</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:Mighty No. 9</title>
+    <ns>2</ns>
+    <id>35</id>
+    <revision>
+      <id>35</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>Rappy 4187 moved page [[User:ELEETE]] to [[User:Mighty No. 9]] without leaving a redirect</comment>
+      <text xml:space="preserve" bytes="29">{{Wikia:User:ELEETE_starter}}</text>
+      <sha1>b7qms2d9tpfvi1ev5ndrhrew663gcyy</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:T</title>
+    <ns>10</ns>
+    <id>36</id>
+    <revision>
+      <id>36</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="579">&lt;nowiki&gt;{{&lt;/nowiki&gt;[[Template:{{{1}}}|{{{1}}}]]{{t/piece|{{{2|---}}}}}{{t/piece|{{{3|---}}}}}{{t/piece|{{{4|---}}}}}{{t/piece|{{{5|---}}}}}{{t/piece|{{{6|---}}}}}{{t/piece|{{{7|---}}}}}{{t/piece|{{{8|---}}}}}{{t/piece|{{{9|---}}}}}{{t/piece|{{{10|---}}}}}{{t/piece|{{{11|---}}}}}{{t/piece|{{{12|---}}}}}{{t/piece|{{{13|---}}}}}{{t/piece|{{{14|---}}}}}{{t/piece|{{{15|---}}}}}{{t/piece|{{{16|---}}}}}{{t/piece|{{{17|---}}}}}{{t/piece|{{{18|---}}}}}{{t/piece|{{{19|---}}}}}{{t/piece|{{{20|---}}}}}{{t/piece|{{{21|---}}}}}&lt;nowiki&gt;}}&lt;/nowiki&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>d49se9v498od26tkx7br49dfrf6ywnj</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:T/piece</title>
+    <ns>10</ns>
+    <id>37</id>
+    <revision>
+      <id>37</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="127">{{#ifeq: {{{1|---}}}|---||&amp;#124;&lt;span style=&quot;color:gray;&quot;&gt;''&amp;lt;{{{1}}}&amp;gt;''&lt;/span&gt;}}&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>si7jwpfofzeeyqufb5wjvb781qr2745</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:!</title>
+    <ns>10</ns>
+    <id>38</id>
+    <revision>
+      <id>38</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="46">&lt;onlyinclude&gt;|&lt;/onlyinclude&gt;
+{{documentation}}</text>
+      <sha1>482k5k6o1iym676dzqlo6yfmyo0tlel</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:!/doc</title>
+    <ns>10</ns>
+    <id>39</id>
+    <revision>
+      <id>39</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="387">;Description
+:This template is used for creating a pipe, in [[Help:Table|wikitables]] contained in [[Help:Parser functions|Parser functions]].
+;Syntax
+:Insert this template using &lt;code&gt;{{t|!}}&lt;/code&gt;
+;See also
+:[[m:Template:!|Template:!]] on Meta-Wiki.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>3zct7fcni9xmnquaa3kgq6swshrdugw</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>File:Wiki.png</title>
+    <ns>6</ns>
+    <id>40</id>
+    <revision>
+      <id>86</id>
+      <parentid>40</parentid>
+      <timestamp>2018-09-25T18:37:33Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>Protected &quot;[[File:Wiki.png]]&quot;: Part of the official interface (‎[edit=sysop] (indefinite) ‎[move=sysop] (indefinite) ‎[create=sysop] (indefinite))</comment>
+      <text xml:space="preserve" bytes="34">{{Permission}}
+[[Category:Images]]</text>
+      <sha1>myvdpdnm7ir7e2yr3aw7ntgqdazv2wf</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:CC-BY-SA</title>
+    <ns>10</ns>
+    <id>41</id>
+    <revision>
+      <id>41</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="297">&lt;div class=&quot;color2&quot; id=&quot;cc-by-sa&quot; style=&quot;width:90%; margin:0 auto; padding:10px; border:1px solid #A8ACA8;&quot;&gt;
+'''''This file is licensed under the [http://creativecommons.org/licenses/by-sa/3.0/ Creative Commons Attribution-Share Alike License].'''''
+&lt;/div&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>k04ulcazpl9psu2t67rl8o3b3335kmv</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Other free</title>
+    <ns>10</ns>
+    <id>42</id>
+    <revision>
+      <id>42</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="211">&lt;div class=&quot;color2&quot; id=&quot;c-fairuse&quot; style=&quot;width:90%; margin:0 auto; padding:10px; border:1px solid #A8ACA8;&quot;&gt;
+'''''This file is licensed under a free license.'''''
+&lt;/div&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>blbx1e8uig8l7uwcw0ujfd03quz5cp8</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Other free/doc</title>
+    <ns>10</ns>
+    <id>43</id>
+    <revision>
+      <id>43</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="318">;Description
+:This template is used to mark images with a free license not covered by other image templates.
+;Syntax
+:Type &lt;code&gt;{{t|Other free}}&lt;/code&gt; on the image information page.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>2fexkneznrobyg4jhnuwg0m6omdqieo</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:CC-BY-SA/doc</title>
+    <ns>10</ns>
+    <id>44</id>
+    <revision>
+      <id>44</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="285">;Description
+:This template is used to mark images with the CC-BY-SA license.
+;Syntax
+:Type &lt;code&gt;{{t|CC-BY-SA}}&lt;/code&gt; on the image information page.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>aot9hw4d4mgiyyscurz5ac65b99vead</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:From Wikimedia</title>
+    <ns>10</ns>
+    <id>45</id>
+    <revision>
+      <id>45</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="244">&lt;div class=&quot;color2&quot; id=&quot;c-fairuse&quot; style=&quot;width:90%; margin:0 auto; padding:10px; border:1px solid #A8ACA8;&quot;&gt;
+'''''This file was originally uploaded on Wikipedia or another Wikimedia project.'''''
+&lt;/div&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>noadqmces8zonw238sdajdnlwyqn21s</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:From Wikimedia/doc</title>
+    <ns>10</ns>
+    <id>46</id>
+    <revision>
+      <id>46</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="361">;Description
+:This template is used to mark images as having been uploaded on [[wikipedia:|Wikipedia]] or another [[wikimedia:|Wikimedia]] project.
+;Syntax
+:Type &lt;code&gt;{{t|From Wikimedia}}&lt;/code&gt; on the image information page.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>4oxdjrlprk0ofdw8zhmsux32eo398qd</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Delete/doc</title>
+    <ns>10</ns>
+    <id>47</id>
+    <revision>
+      <id>47</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="328">;Description
+:This template is used to mark pages for deletion, categorizing them in [[:Category:Candidates for deletion]].
+;Syntax
+:Type &lt;code&gt;{{t|delete}}&lt;/code&gt; on the page to be deleted.'''
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>q5ufecdlvxt096wtqf44vy2afa30c8n</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Delete</title>
+    <ns>10</ns>
+    <id>48</id>
+    <revision>
+      <id>48</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="474">&lt;div name=&quot;Deletion notice&quot; class=&quot;boilerplate metadata&quot; id=&quot;delete&quot; style=&quot;background-color:#fee; margin:1em; padding:5px 10px; border:1px solid #aaa;&quot;&gt;
+'''This page is a candidate for deletion.'''
+
+''Remember to check [[Special:Whatlinkshere/{{FULLPAGENAME}}|what links here]] and [{{fullurl:{{FULLPAGENAME}}|action=history}} the page history] before deletion.''&lt;/div&gt;&lt;includeonly&gt;[[Category:Candidates for deletion]]&lt;/includeonly&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>cuf93rpdth5ijsd8c024rjge624fs32</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Disambig/doc</title>
+    <ns>10</ns>
+    <id>49</id>
+    <revision>
+      <id>49</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="438">;Description
+:Marks an article as a disambiguation page, adding a banner to the article and categorizing it under [[:Category:Disambiguations]].
+:Articles using this template will also appear on [[Special:Disambiguations]].
+;Syntax
+:Add &lt;code&gt;{{t|disambig}}&lt;/code&gt; at the top of a disambiguation page.
+
+&lt;includeonly&gt;[[Category:Templates|Disambiguation]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>hqlr92c995b2je1grwsmqjp4nsoqyyp</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Disambig</title>
+    <ns>10</ns>
+    <id>50</id>
+    <revision>
+      <id>50</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="702">&lt;div name=&quot;Disambiguation notice&quot; class=&quot;boilerplate metadata&quot; id=&quot;disambig&quot; style=&quot;background-color: #eef; margin: 0 1em; padding: 0 10px; border: 1px solid #aaa;&quot;&gt;
+'''This article is a disambiguation page for {{PAGENAME}}'''
+
+The following is a list of links to pages that might share the same title.&lt;br/&gt;
+Please follow one of the disambiguation links below or [[Special:Search|search]] to find the page you were looking for if it is not listed. If an [[Special:Whatlinkshere/{{FULLPAGENAME}}|internal link]] led you here, you may wish to change the link to point directly to the intended article.
+&lt;/div&gt;&lt;includeonly&gt;[[Category:Disambiguations]]&lt;/includeonly&gt;&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>600jt8jdvls8xx6v2acv6hnpubhoqu0</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox book/doc</title>
+    <ns>10</ns>
+    <id>51</id>
+    <revision>
+      <id>51</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="1038">==Description==
+To use this template, copy the following code and fill in the appropriate fields.
+
+==Syntax==
+&lt;pre&gt;{{infobox box
+ | title         = 
+ | image         = [e.g. &quot;Example.jpg&quot;]
+ | author        = 
+ | illustrator   = 
+ | datePublished = 
+ | publisher     = 
+ | previous      = 
+ | next          = 
+}}&lt;/pre&gt;
+
+==Sample output==
+{{infobox book
+ | title         = The Adventures of Flower
+ | image         = Example.jpg
+ | author        = Alice
+ | illustrator   = Bob
+ | datePublished = April 1928
+ | publisher     = Arthur's
+ | previous      = Book One
+ | next          = Book Three
+}}
+&lt;pre&gt;{{infobox book
+ | title         = The Adventures of Flower
+ | image         = Example.jpg
+ | author        = Alice
+ | illustrator   = Bob
+ | datePublished = April 1928
+ | publisher     = Arthur's
+ | previous      = Book One
+ | next          = Book Three
+}}&lt;/pre&gt;
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]][[Category:Templates/Infobox|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>700xfm4ikbyx0ul5aaovv99r8n2v1if</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox episode/doc</title>
+    <ns>10</ns>
+    <id>52</id>
+    <revision>
+      <id>52</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="1230">==Description==
+To use this template, copy the following code and fill in the appropriate fields.
+
+==Syntax==
+&lt;pre&gt;{{infobox episode
+ | title             = 
+ | partOfSeason      = 
+ | episodeNumber     = 
+ | image             = [e.g. &quot;Example.jpg&quot;]
+ | airdate           = 
+ | writer            = 
+ | director          = 
+ | previousEpisode   = 
+ | nextEpisode       = 
+}}&lt;/pre&gt;
+
+==Sample output==
+{{infobox episode
+ | title             = Flower of Babel
+ | partOfSeason      = One
+ | episodeNumber     = Three
+ | image             = Example.jpg
+ | airdate           = Unaired
+ | writer            = D. Righta
+ | director          = A. di Rektour
+ | previousEpisode   = Episode Two
+ | nextEpisode       = Episode Four
+}}&lt;pre&gt;{{infobox episode
+ | title             = Flower of Babel
+ | partOfSeason      = One
+ | episodeNumber     = Three
+ | image             = Example.jpg
+ | airdate           = Unaired
+ | writer            = D. Righta
+ | director          = A. di Rektour
+ | previousEpisode   = Episode Two
+ | nextEpisode       = Episode Four
+}}&lt;/pre&gt;
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]][[Category:Templates/Infobox|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>iymme36gzb59ye8rro011fk781s8eei</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox book</title>
+    <ns>10</ns>
+    <id>53</id>
+    <revision>
+      <id>53</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="613">&lt;infobox&gt;
+	&lt;title source=&quot;title&quot;/&gt;
+	&lt;image source=&quot;image&quot;&gt;&lt;caption source=&quot;imagecaption&quot;/&gt;&lt;/image&gt;
+	&lt;data source=&quot;author&quot;&gt;&lt;label&gt;Author&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;illustrator&quot;&gt;&lt;label&gt;Illustrator&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;datePublished&quot;&gt;&lt;label&gt;Published on&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;publisher&quot;&gt;&lt;label&gt;Publisher&lt;/label&gt;&lt;/data&gt;
+	&lt;group layout=&quot;horizontal&quot;&gt;
+		&lt;header&gt;Publication order&lt;/header&gt;
+		&lt;data source=&quot;previous&quot;&gt;&lt;label&gt;Previous&lt;/label&gt;&lt;/data&gt;
+		&lt;data source=&quot;next&quot;&gt;&lt;label&gt;Next&lt;/label&gt;&lt;/data&gt;
+	&lt;/group&gt;
+&lt;/infobox&gt;&lt;includeonly&gt;[[Category:Books]]&lt;/includeonly&gt;&lt;noinclude&gt;{{Documentation}}&lt;/noinclude&gt;</text>
+      <sha1>h28dt4u0jniqgyz88w6zwspo9vzrg0d</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox episode</title>
+    <ns>10</ns>
+    <id>54</id>
+    <revision>
+      <id>54</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="679">&lt;infobox&gt;
+	&lt;title source=&quot;title&quot;/&gt;
+	&lt;image source=&quot;image&quot;&gt;&lt;caption source=&quot;imagecaption&quot;/&gt;&lt;/image&gt;
+	&lt;data source=&quot;partOfSeason&quot;&gt;&lt;label&gt;Season&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;episodeNumber&quot;&gt;&lt;label&gt;Episode&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;airDate&quot;&gt;&lt;label&gt;Air date&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;writer&quot;&gt;&lt;label&gt;Writer&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;director&quot;&gt;&lt;label&gt;Director&lt;/label&gt;&lt;/data&gt;
+	&lt;group layout=&quot;horizontal&quot;&gt;
+	    &lt;header&gt;Episode guide&lt;/header&gt;
+	    &lt;data source=&quot;previousEpisode&quot;&gt;&lt;label&gt;Previous&lt;/label&gt;&lt;/data&gt;
+	    &lt;data source=&quot;nextEpisode&quot;&gt;&lt;label&gt;Next&lt;/label&gt;&lt;/data&gt;
+	&lt;/group&gt;
+&lt;/infobox&gt;&lt;includeonly&gt;[[Category:Episodes]]&lt;/includeonly&gt;&lt;noinclude&gt;{{Documentation}}&lt;/noinclude&gt;</text>
+      <sha1>iwv7hvnd4ux3z319pp4r1d9q4b47ykx</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox quest/doc</title>
+    <ns>10</ns>
+    <id>55</id>
+    <revision>
+      <id>55</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>/* Description */</comment>
+      <text xml:space="preserve" bytes="894">{{infobox quest
+ | title         = Example infobox
+ | image         = Example.jpg
+ | start         = Chrys
+ | end           = Geran
+ | prerequisites = None
+ | level         = 5
+ | location      = Earth
+ | rewards       = Justice-Wrought Petals
+ | previous      = A
+ | next          = C
+}}
+==Description==
+To use this template, copy the following code and fill in the appropriate fields. To add a field, use [[Special:InfoboxBuilder]].
+
+==Syntax==
+&lt;pre&gt;
+{{infobox quest
+ | title         = 
+ | image         = [e.g. &quot;Example.jpg&quot;]
+ | imagecaption  = 
+ | start         = 
+ | end           = 
+ | prerequisites = 
+ | level         = 
+ | location      = 
+ | rewards       = 
+ | previous      =
+ | next          =
+}}
+&lt;/pre&gt;
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]][[Category:Templates/Infobox|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>mc3n4eq8ajao7je081rwc0xpuez2nc5</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox item/doc</title>
+    <ns>10</ns>
+    <id>56</id>
+    <revision>
+      <id>56</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="925">==Description==
+To use this template, copy the following code and fill in the appropriate fields.
+
+==Syntax==
+&lt;pre&gt;
+{{infobox item
+ | title         = 
+ | image         = [e.g. &quot;Example.jpg&quot;]
+ | imagecaption  = 
+ | type          = 
+ | effects       = 
+ | source        = 
+ | buy           = 
+ | sell          = 
+}}
+&lt;/pre&gt;
+
+==Samples==
+{{infobox item
+ | title         = Power Flower
+ | image         = Example.jpg
+ | type          = Food
+ | effects       = +1 Fire
+ | source        = Vendor
+ | buy           = 5g
+ | sell          = 1g
+}}&lt;pre&gt;
+{{infobox item
+ | title         = Power Flower
+ | image         = Example.jpg
+ | type          = Food
+ | effects       = +1 Fire
+ | source        = Vendor
+ | buy           = 5g
+ | sell          = 1g
+}}
+&lt;/pre&gt;&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]][[Category:Templates/Infobox|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>rvf9hey4pgic9qy21k7m4zprw4ckmwr</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox item</title>
+    <ns>10</ns>
+    <id>57</id>
+    <revision>
+      <id>57</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="458">&lt;infobox&gt;
+	&lt;title source=&quot;title&quot;/&gt;
+	&lt;image source=&quot;image&quot;&gt;&lt;caption source=&quot;imagecaption&quot;/&gt;&lt;/image&gt;
+	&lt;data source=&quot;type&quot;&gt;&lt;label&gt;Type&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;effects&quot;&gt;&lt;label&gt;Effects&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;source&quot;&gt;&lt;label&gt;Source&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;buy&quot;&gt;&lt;label&gt;Cost to buy&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;sell&quot;&gt;&lt;label&gt;Cost to sell&lt;/label&gt;&lt;/data&gt;
+&lt;/infobox&gt;&lt;includeonly&gt;[[Category:Items]]&lt;/includeonly&gt;&lt;noinclude&gt;{{Documentation}}&lt;/noinclude&gt;</text>
+      <sha1>3jw03to6tc9qvqrja4neog4h50v3tle</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox quest</title>
+    <ns>10</ns>
+    <id>58</id>
+    <revision>
+      <id>58</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="705">&lt;infobox&gt;
+	&lt;title source=&quot;title&quot;/&gt;
+	&lt;image source=&quot;image&quot;&gt;&lt;caption source=&quot;imagecaption&quot;/&gt;&lt;/image&gt;
+		&lt;data source=&quot;start&quot;&gt;&lt;label&gt;Start&lt;/label&gt;&lt;/data&gt;
+		&lt;data source=&quot;end&quot;&gt;&lt;label&gt;End&lt;/label&gt;&lt;/data&gt;
+		&lt;data source=&quot;prerequisites&quot;&gt;&lt;label&gt;Prerequisites&lt;/label&gt;&lt;/data&gt;
+		&lt;data source=&quot;level&quot;&gt;&lt;label&gt;Level&lt;/label&gt;&lt;/data&gt;
+		&lt;data source=&quot;location&quot;&gt;&lt;label&gt;Location&lt;/label&gt;&lt;/data&gt;
+		&lt;data source=&quot;rewards&quot;&gt;&lt;label&gt;Rewards&lt;/label&gt;&lt;/data&gt;
+	&lt;group layout=&quot;horizontal&quot;&gt;
+		&lt;header&gt;Quest progression&lt;/header&gt;
+		&lt;data source=&quot;previous&quot;&gt;&lt;label&gt;Previous&lt;/label&gt;&lt;/data&gt;
+		&lt;data source=&quot;next&quot;&gt;&lt;label&gt;Next&lt;/label&gt;&lt;/data&gt;
+	&lt;/group&gt;
+&lt;/infobox&gt;&lt;includeonly&gt;[[Category:Quests]]&lt;/includeonly&gt;&lt;noinclude&gt;{{Documentation}}&lt;/noinclude&gt;</text>
+      <sha1>h5c1r9le1g8b0e35rr3p4pvbqyvcb4q</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox character/doc</title>
+    <ns>10</ns>
+    <id>59</id>
+    <revision>
+      <id>59</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <text xml:space="preserve" bytes="1334">==Description==
+To use this template, copy the following code and fill in the appropriate fields.
+
+==Syntax==
+&lt;pre&gt;
+{{infobox character
+ | name         =
+ | image        =
+ | imagecaption =
+ | aliases      =
+ | affiliation  =
+ | marital      =
+ | birthDate    =
+ | birthPlace   =
+ | deathDate    =
+ | deathPlace   =
+ | species      =
+ | gender       =
+ | height       =
+ | weight       =
+ | eyes         =
+}}
+&lt;/pre&gt;
+
+==Samples==
+{{infobox character
+ | name         = Flowa
+ | image        = Example.jpg
+ | imagecaption = Flowa, at rest
+ | aliases      = Flo
+ | affiliation  =
+ | marital      =
+ | birthDate    = July 21st, 2013
+ | birthPlace   = Iowa
+ | deathDate    =
+ | deathPlace   =
+ | species      = Plant
+ | gender       =
+ | height       =
+ | weight       =
+ | eyes         = 
+}}
+&lt;pre&gt;
+{{infobox character
+ | name         = Flowa
+ | image        = Example.jpg
+ | imagecaption = Flowa, at rest
+ | aliases      = Flo
+ | affiliation  =
+ | marital      =
+ | birthDate    = July 21st, 2013
+ | birthPlace   = Iowa
+ | deathDate    =
+ | deathPlace   =
+ | species      = Plant
+ | gender       =
+ | height       =
+ | weight       =
+ | eyes         = 
+}}
+&lt;/pre&gt;
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]][[Category:Templates/Infobox|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>981yy5sr5k6ihlj8hhr4ff63zwtgbbk</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox location/doc</title>
+    <ns>10</ns>
+    <id>60</id>
+    <revision>
+      <id>60</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="1159">==Description==
+To use this template, copy the following code and fill in the appropriate fields.
+
+==Syntax==
+&lt;pre&gt;
+{{infobox location
+ | title         = 
+ | image         = [e.g. &quot;Example.jpg&quot;]
+ | imagecaption  = 
+ | map           = [e.g. &quot;Example.jpg&quot;]
+ | mapcaption    = 
+ | type          = 
+ | level         = 
+ | location      = 
+ | inhabitants   = 
+}}
+&lt;/pre&gt;
+
+==Samples==
+{{infobox location
+ | title         = Flora Island
+ | image         = Example.jpg
+ | imagecaption  = The island
+ | map           = Example.jpg
+ | mapcaption    = Zone map
+ | type          = Contested
+ | level         = 1-5
+ | location      = Earth
+ | inhabitants   = Stompy Humans, Drinky Bees
+}}&lt;pre&gt;
+{{infobox location
+ | title         = Flora Island
+ | image         = Example.jpg
+ | imagecaption  = The island
+ | map           = Example.jpg
+ | mapcaption    = Zone map
+ | type          = Contested
+ | level         = 1-5
+ | location      = Earth
+ | inhabitants   = Stompy Humans, Drinky Bees
+}}
+&lt;/pre&gt;&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]][[Category:Templates/Infobox|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>m6e3wvc984c78x17wgaavyxrk6sjzxp</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox location</title>
+    <ns>10</ns>
+    <id>61</id>
+    <revision>
+      <id>61</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="474">&lt;infobox&gt;
+	&lt;title source=&quot;title&quot;/&gt;
+	&lt;image source=&quot;image&quot;&gt;&lt;caption source=&quot;imagecaption&quot;/&gt;&lt;/image&gt;
+	&lt;image source=&quot;map&quot;&gt;&lt;caption source=&quot;mapcaption&quot;/&gt;&lt;/image&gt;
+	&lt;data source=&quot;type&quot;&gt;&lt;label&gt;Type&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;level&quot;&gt;&lt;label&gt;Level&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;location&quot;&gt;&lt;label&gt;Location&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;inhabitants&quot;&gt;&lt;label&gt;Inhabitants&lt;/label&gt;&lt;/data&gt;
+&lt;/infobox&gt;&lt;includeonly&gt;[[Category:Locations]]&lt;/includeonly&gt;&lt;noinclude&gt;{{Documentation}}&lt;/noinclude&gt;</text>
+      <sha1>bvrimp1y7cq9ggij39zjid9h9kbc3kf</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox character</title>
+    <ns>10</ns>
+    <id>62</id>
+    <revision>
+      <id>62</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="1201">&lt;infobox&gt;
+	&lt;title source=&quot;name&quot;/&gt;
+	&lt;image source=&quot;image&quot;&gt;
+	    &lt;caption source=&quot;imagecaption&quot; /&gt;
+	&lt;/image&gt;
+	&lt;group&gt;
+	    &lt;data source=&quot;aliases&quot;&gt;&lt;label&gt;Aliases&lt;/label&gt;&lt;/data&gt;
+	    &lt;data source=&quot;relatives&quot;&gt;&lt;label&gt;Relatives&lt;/label&gt;&lt;/data&gt;
+	    &lt;data source=&quot;affiliation&quot;&gt;&lt;label&gt;Affiliation&lt;/label&gt;&lt;/data&gt;
+    &lt;/group&gt;
+    &lt;group&gt;
+        &lt;header&gt;Biographical information&lt;/header&gt;
+        &lt;data source=&quot;marital&quot;&gt;&lt;label&gt;Marital status&lt;/label&gt;&lt;/data&gt;
+    	&lt;data source=&quot;birthDate&quot;&gt;&lt;label&gt;Date of birth&lt;/label&gt;&lt;/data&gt;
+        &lt;data source=&quot;birthPlace&quot;&gt;&lt;label&gt;Place of birth&lt;/label&gt;&lt;/data&gt;
+        &lt;data source=&quot;deathDate&quot;&gt;&lt;label&gt;Date of death&lt;/label&gt;&lt;/data&gt;
+        &lt;data source=&quot;deathPlace&quot;&gt;&lt;label&gt;Place of death&lt;/label&gt;&lt;/data&gt;
+    &lt;/group&gt;
+    &lt;group&gt;
+        &lt;header&gt;Physical description&lt;/header&gt;
+        &lt;data source=&quot;species&quot;&gt;&lt;label&gt;Species&lt;/label&gt;&lt;/data&gt;
+        &lt;data source=&quot;gender&quot;&gt;&lt;label&gt;Gender&lt;/label&gt;&lt;/data&gt;
+        &lt;data source=&quot;height&quot;&gt;&lt;label&gt;Height&lt;/label&gt;&lt;/data&gt;
+        &lt;data source=&quot;weight&quot;&gt;&lt;label&gt;Weight&lt;/label&gt;&lt;/data&gt;
+        &lt;data source=&quot;eyes&quot;&gt;&lt;label&gt;Eye color&lt;/label&gt;&lt;/data&gt;
+	&lt;/group&gt;
+&lt;/infobox&gt;&lt;includeonly&gt;[[Category:Characters]]&lt;/includeonly&gt;&lt;noinclude&gt;{{Documentation}}&lt;/noinclude&gt;</text>
+      <sha1>lxb19p5b8l8eelwfd08dcpkvq1svhqu</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox album/doc</title>
+    <ns>10</ns>
+    <id>63</id>
+    <revision>
+      <id>63</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="1109">==Description==
+To use this template, enter the following and fill in the appropriate fields. Most fields left blank will not show up. Don't forget to include brackets, to make the fields into links.
+
+==Syntax==
+&lt;pre&gt;
+{{infobox album
+ | title         = 
+ | image         = [e.g. &quot;Example.jpg&quot;]
+ | imagecaption  = 
+ | artist        = 
+ | released      = 
+ | recorded      = 
+ | length        = 
+ | label         = 
+ | producer      = 
+}}
+&lt;/pre&gt;
+
+==Samples==
+{{infobox album
+ | title         = Fleur
+ | image         = Example.jpg
+ | artist        = Marigold
+ | released      = June 2012
+ | recorded      = 2011
+ | length        = 88:88
+ | label         = Spring
+ | producer      = Daffy
+}}
+&lt;pre&gt;
+{{infobox album
+ | title         = Fleur
+ | image         = Example.jpg
+ | artist        = Marigold
+ | released      = June 2012
+ | recorded      = 2011
+ | length        = 88:88
+ | label         = Spring
+ | producer      = Daffy
+}}
+&lt;/pre&gt;&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]][[Category:Templates/Infobox|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>pxpfsvkdql29utgja9lwj2x986sjaec</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox album</title>
+    <ns>10</ns>
+    <id>64</id>
+    <revision>
+      <id>64</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="517">&lt;infobox&gt;
+	&lt;title source=&quot;title&quot;/&gt;
+	&lt;image source=&quot;image&quot;&gt;&lt;caption source=&quot;imagecaption&quot;/&gt;&lt;/image&gt;
+	&lt;data source=&quot;artist&quot;&gt;&lt;label&gt;Artist&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;released&quot;&gt;&lt;label&gt;Released&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;recorded&quot;&gt;&lt;label&gt;Recorded&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;length&quot;&gt;&lt;label&gt;Length&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;label&quot;&gt;&lt;label&gt;Label&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;producer&quot;&gt;&lt;label&gt;Producer&lt;/label&gt;&lt;/data&gt;
+&lt;/infobox&gt;&lt;includeonly&gt;[[Category:Albums]]&lt;/includeonly&gt;&lt;noinclude&gt;{{Documentation}}&lt;/noinclude&gt;</text>
+      <sha1>8khoecs4yt917hhsbeci22vw41botds</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Navbox/doc</title>
+    <ns>10</ns>
+    <id>65</id>
+    <revision>
+      <id>65</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="1812">;Description
+:This template is used to create a basic navigation box. You can do so by calling the template, via the steps under &quot;Syntax&quot;, but it is recommended to '''copy the code verbatim''' via the steps under &quot;Navbox Creation&quot;.
+;Navbox Creation
+&lt;createbox&gt;
+prefix=Template:
+preload=Template:Navbox
+editintro=Template:Navbox/doc
+buttonlabel=Make your navbox!
+default = Navbox Foo
+&lt;/createbox&gt;
+#Think of a name for your navbox, like &quot;Navbox Foo&quot;. Type it in the above field, press the button, and save the page immediately. Be ready to return to ''this'' page to see the rest of the instructions.
+#Edit the resulting page in source mode.
+#Replace &lt;code&gt;{{{header}}}&lt;/code&gt; with the text you would like to appear in the header.
+#Replace &lt;code&gt;{{{body}}}&lt;/code&gt; with the text you would like to appear in the body.
+#To add another section, copy these four lines of code immediately below the lines in the existing code that they resemble:
+&lt;pre&gt;|-
+! style=&quot;padding:0.2em 0.5em;&quot; nowrap=&quot;nowrap&quot; class=&quot;color1&quot; | {{{header}}}
+|-
+| style=&quot;padding:0.2em 0.5em;&quot; | {{{body}}}&lt;/pre&gt;
+
+Save the page once you have added as many sections as you needed, and filled them with content. You may also want to create a /doc subpage explaining that to call the resulting template, one must only type &lt;code&gt;{&lt;nowiki/&gt;{Navbox Foo}}&lt;/code&gt;, or rather, whatever we decided to name the template in step 1.
+
+;Syntax
+
+&lt;pre&gt;{{navbox
+|header=Land of Bob
+|body=This &lt;nowiki&gt;[[place]]&lt;/nowiki&gt; and that &lt;nowiki&gt;[[place]]&lt;/nowiki&gt;.
+}}&lt;/pre&gt;
+
+:Results in...
+
+{{navbox
+|header=Land of Bob
+|body=This &lt;nowiki&gt;[[place]]&lt;/nowiki&gt; and that &lt;nowiki&gt;[[place]]&lt;/nowiki&gt;.
+}}
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]][[Category:Templates/Navbox|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>97glr7dydvlwxiiq6jffdazymdzq5yq</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Navbox</title>
+    <ns>10</ns>
+    <id>66</id>
+    <revision>
+      <id>66</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="266">{| style=&quot;width:100%; margin-top:1em; border:1px solid #999; font-size:90%; text-align:center;&quot;
+|-
+! style=&quot;padding:0.2em 0.5em;&quot; nowrap=&quot;nowrap&quot; class=&quot;color1&quot; | {{{header}}}
+|-
+| style=&quot;padding:0.2em 0.5em;&quot; | {{{body}}}
+|}&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>3xkfiaf5hr2cfvrz4dyzao8xl6lsfww</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Category:Candidates for deletion</title>
+    <ns>14</ns>
+    <id>67</id>
+    <revision>
+      <id>67</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="138">Pages in this category have been labelled for deletion. To add a page to this category, type {{t|delete}} on the page.
+[[Category:Browse]]</text>
+      <sha1>2qwmtb1dedeabxhi0oyp4svnugwqb0t</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Category:Disambiguations</title>
+    <ns>14</ns>
+    <id>68</id>
+    <revision>
+      <id>68</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="452">This category contains [[Help:Disambiguation|disambiguation]] pages &amp;mdash; navigational aids which list other pages that might otherwise share the same title. If an internal link referred you to one of these pages, you might want to go back and fix it to point directly to the intended page.
+
+'''Pages may be included in this category by the addition of the template {{t|disambig}} just before the list of similarly-named pages.'''
+[[Category:Browse]]</text>
+      <sha1>furxxgr9zf40s9y007tx7szmx351zsy</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Category:Help</title>
+    <ns>14</ns>
+    <id>69</id>
+    <revision>
+      <id>69</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>Replaced content with &quot;'''For a full list of help pages, see [[Help:Contents]],''' which includes help pages shared across Wikia.
+[[Category:Browse]]&quot;</comment>
+      <text xml:space="preserve" bytes="126">'''For a full list of help pages, see [[Help:Contents]],''' which includes help pages shared across Wikia.
+[[Category:Browse]]</text>
+      <sha1>fg9shi8m07api0fzn82s3fde01ig7h4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Category:Blog posts</title>
+    <ns>14</ns>
+    <id>70</id>
+    <revision>
+      <id>70</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="20">
+[[Category:Browse]]</text>
+      <sha1>puqc8r9eprs4g8tnd3en9i77m5fefen</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Category:Images</title>
+    <ns>14</ns>
+    <id>71</id>
+    <revision>
+      <id>71</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="49">'''Images''' on {{SITENAME}}.
+[[Category:Browse]]</text>
+      <sha1>49yssp8fazse6foxsqh3d3jrtf6h4ry</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:!!</title>
+    <ns>10</ns>
+    <id>72</id>
+    <revision>
+      <id>72</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="43">||&lt;noinclude&gt;
+{{documentation}}&lt;/noinclude&gt;</text>
+      <sha1>9w1l3rx1tksmytabfwcd6ift27gzd42</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:!!/doc</title>
+    <ns>10</ns>
+    <id>73</id>
+    <revision>
+      <id>73</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="393">;Description
+:This template is used for creating two pipes, in [[Help:Table|wikitables]] contained in [[Help:Parser functions|Parser functions]].
+;Syntax
+:Insert this template using &lt;code&gt;{{t|!!}}&lt;/code&gt;
+;See also
+:[[m:Template:!!|Template:!!]] on Meta-Wiki.
+
+&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>mbfsvjrrc7eqir43otdm26o5j3emthc</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox event</title>
+    <ns>10</ns>
+    <id>74</id>
+    <revision>
+      <id>74</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="359">&lt;infobox&gt;
+	&lt;title source=&quot;title&quot;/&gt;
+	&lt;image source=&quot;image&quot;&gt;&lt;caption source=&quot;imagecaption&quot;/&gt;&lt;/image&gt;
+	&lt;data source=&quot;performers&quot;&gt;&lt;label&gt;Performers&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;date&quot;&gt;&lt;label&gt;Date&lt;/label&gt;&lt;/data&gt;
+	&lt;data source=&quot;location&quot;&gt;&lt;label&gt;Location&lt;/label&gt;&lt;/data&gt;
+&lt;/infobox&gt;&lt;includeonly&gt;[[Category:Events]]&lt;/includeonly&gt;&lt;noinclude&gt;{{Documentation}}&lt;/noinclude&gt;</text>
+      <sha1>3z1k7bytkr6hryueqk2da5zb6ycten6</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox event/doc</title>
+    <ns>10</ns>
+    <id>75</id>
+    <revision>
+      <id>75</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="837">==Description==
+To use this template, copy the following code and fill in the appropriate fields.
+
+==Syntax==
+&lt;pre&gt;
+{{infobox event
+ | title         = 
+ | image         = [e.g. &quot;Example.jpg&quot;]
+ | imagecaption  = 
+ | performers  = 
+ | date          = 
+ | location      = 
+}}
+&lt;/pre&gt;
+
+==Samples==
+{{infobox event
+ | title         = Flower du Jour
+ | image         = Example.jpg
+ | performers    = Awesome Ones
+ | date          = All the time
+ | location      = Everywhere
+}}
+&lt;pre&gt;
+{{infobox event
+ | title         = Flower du Jour
+ | image         = Example.jpg
+ | performers    = Awesome Ones
+ | date          = All the time
+ | location      = Everywhere
+}}
+&lt;/pre&gt;&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]][[Category:Templates/Infobox|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>2g2nywb4twx8nc7z1eve1q04xvcaje7</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:Wikia</title>
+    <ns>2</ns>
+    <id>76</id>
+    <revision>
+      <id>76</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>Replacing page with '{{int:User Wikia}}'</comment>
+      <text xml:space="preserve" bytes="18">{{int:User Wikia}}</text>
+      <sha1>523y32wlrciw94v7se887e8h7ugsauc</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Quote</title>
+    <ns>10</ns>
+    <id>77</id>
+    <revision>
+      <id>77</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="264">&lt;blockquote class=&quot;quote&quot;&gt;&quot;''{{{quote|{{{1}}}}}}''&quot;
+{{#if:{{{speaker|{{{2|}}}}}}|&lt;cite&gt;― {{{speaker|{{{2}}}}}}{{#if:{{{source|{{{3|}}}}}}|&lt;sup class=&quot;noprint&quot;&gt;[[{{{source|{{{3}}}}}}|[source]]]&lt;/sup&gt;}}&lt;/cite&gt;}}&lt;/blockquote&gt;&lt;noinclude&gt;{{Documentation}}&lt;/noinclude&gt;</text>
+      <sha1>tgpkqdjetj1bfq98v0u96wq5rgv56db</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Quote/doc</title>
+    <ns>10</ns>
+    <id>78</id>
+    <revision>
+      <id>78</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <minor/>
+      <comment>1 revision: Updates made for portability</comment>
+      <text xml:space="preserve" bytes="1054">==Description==
+To use this template, enter the following and fill in the appropriate fields. Most fields left blank will not show up.
+
+==Syntax==
+&lt;pre&gt;
+{{Quote
+ | quote   = 
+ | speaker = 
+ | source  = 
+}}
+&lt;/pre&gt;
+
+As an alternative, these can be placed in positional order. 
+==Samples==
+{{Quote
+ | quote   = When you play the game of thrones, you win or you die.
+ | speaker = [[w:c:gameofthrones:Cersei Lannister|Cersei Lannister]]
+ | source  = w:c:gameofthrones:You Win or You Die
+}}
+&lt;pre&gt;
+{{Quote
+ | quote   = When you play the game of thrones, you win or you die.
+ | speaker = [[w:c:gameofthrones:Cersei Lannister|Cersei Lannister]]
+ | source  = w:c:gameofthrones:You Win or You Die
+}}
+&lt;/pre&gt;
+or
+
+&lt;pre&gt;
+{{Quote
+ | When you play the game of thrones, you win or you die.
+ | [[w:c:gameofthrones:Cersei Lannister|Cersei Lannister]]
+ | w:c:gameofthrones:You Win or You Die
+}}
+&lt;/pre&gt;&lt;includeonly&gt;[[Category:Templates|{{PAGENAME}}]][[Category:Templates/Quote|{{PAGENAME}}]]&lt;/includeonly&gt;&lt;noinclude&gt;[[Category:Template documentation|{{PAGENAME}}]]&lt;/noinclude&gt;</text>
+      <sha1>sj3ul7q0u9s7z454hkgn24lt86rcb3t</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:DaNASCAT</title>
+    <ns>2</ns>
+    <id>79</id>
+    <redirect title="User:TimmyQuivy" />
+    <revision>
+      <id>79</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>FANDOMbot moved page [[User:DaNASCAT]] to [[User:TimmyQuivy]]: Automatically moved page while renaming the user &quot;[[User:DaNASCAT|DaNASCAT]]&quot; to &quot;[[User:TimmyQuivy|TimmyQuivy]]&quot;</comment>
+      <text xml:space="preserve" bytes="29">#REDIRECT [[User:TimmyQuivy]]</text>
+      <sha1>cnf84chjwrqk36yja9sc5vahgqotmo8</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Main Page</title>
+    <ns>0</ns>
+    <id>80</id>
+    <redirect title="PaSa Wiki" />
+    <revision>
+      <id>82</id>
+      <timestamp>2018-09-25T18:37:28Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <comment>FANDOM moved page [[Main Page]] to [[PaSa Wiki]]: SEO</comment>
+      <text xml:space="preserve" bytes="23">#REDIRECT [[PaSa Wiki]]</text>
+      <sha1>0vrzrm4508zfw8g2hjy1plp05yuwlld</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>MediaWiki:Mainpage</title>
+    <ns>8</ns>
+    <id>81</id>
+    <revision>
+      <id>107</id>
+      <parentid>105</parentid>
+      <timestamp>2018-09-25T21:02:19Z</timestamp>
+      <contributor>
+        <username>FANDOM</username>
+        <id>32769624</id>
+      </contributor>
+      <text xml:space="preserve" bytes="9">PaSa Wiki</text>
+      <sha1>kf1ktz62t4jixkawb1h23qy2yehf1nq</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Message Wall:Sass.balint</title>
+    <ns>1200</ns>
+    <id>82</id>
+    <revision>
+      <id>84</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>FANDOMbot</username>
+        <id>32794352</id>
+      </contributor>
+      <minor/>
+      <text xml:space="preserve" bytes="0" />
+      <sha1>phoiac9h4m842xq45sp7s6u21eteeq1</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Thread:Sass.balint/@comment-8-20180925183729</title>
+    <ns>1201</ns>
+    <id>83</id>
+    <revision>
+      <id>85</id>
+      <timestamp>2018-09-25T18:37:29Z</timestamp>
+      <contributor>
+        <username>Sannse</username>
+        <id>8</id>
+      </contributor>
+      <comment>Created page with &quot;Hello, I'm a member of FANDOM's Community Support team. We're excited to have {{subst:SITENAME}} as part of the FANDOM community!  It may seem like there’s a lot to do, but ...&quot;</comment>
+      <text xml:space="preserve" bytes="937">Hello, I'm a member of FANDOM's Community Support team. We're excited to have PaSa Wiki as part of the FANDOM community!
+
+It may seem like there’s a lot to do, but we’re here to help make getting started quick and easy. Here are some helpful tips and links to get your community going:
+
+*Check out [[Special:WikiFeatures|Wiki Features]] to turn on some special features including our popular community Chat.
+*Customize your community’s color and style by visiting the [[Special:ThemeDesigner|Theme Designer]].
+*Stop by [[w:c:community|Community Central]] to check out the [[w:c:community:Blog:Wikia_Staff_Blog|staff blog]], and ask questions on our [[w:c:community:Special:Forum|community forum]].
+*Lastly, visit our [[Help:Contents|help pages]] to learn the ins and outs of using FANDOM, or visit [[w:c:community:Wikia_University|FANDOM University]] for quick how-to videos.
+
+Have fun!&lt;ac_metadata title=&quot;Welcome!&quot;&gt; &lt;/ac_metadata&gt;</text>
+      <sha1>i4u5m27vkkr0rl6nuel2eop0z1cp8bp</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>User:Sass.balint</title>
+    <ns>2</ns>
+    <id>84</id>
+    <revision>
+      <id>156</id>
+      <parentid>155</parentid>
+      <timestamp>2018-09-26T08:03:59Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="151">'''Sass Bálint'''
+
+szülő
+
+Mici 2009-2017a
+&lt;br/&gt;
+Lencsi 2011b-
+&lt;br/&gt;
+Csöpi 2014c-
+&lt;br/&gt;
+Jáni 2016a-
+
+[http://users.itk.ppke.hu/~sass saját honlap]</text>
+      <sha1>24gdyuga61fz9uyxmgia4a6vc6uxtqi</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Szerkesztések</title>
+    <ns>0</ns>
+    <id>85</id>
+    <revision>
+      <id>102</id>
+      <parentid>101</parentid>
+      <timestamp>2018-09-25T20:52:23Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="29">&lt;activityfeed&gt;&lt;/activityfeed&gt;</text>
+      <sha1>nf6fz14yj08sw1gn8wbox22osxmj04p</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Évfolyamok-feladatai</title>
+    <ns>0</ns>
+    <id>86</id>
+    <revision>
+      <id>144</id>
+      <parentid>113</parentid>
+      <timestamp>2018-09-25T23:36:00Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="214"># ?
+# elsőáldozásnál segít
+# elsőáldozás
+# ?
+# október 6. műsor; tavasszal János vitéz előadás
+# március 15. műsor (?); elsőáldozásnál őrangyal
+# június 4. műsor (?)
+# október 23. műsor (?)</text>
+      <sha1>hhfdljx9zwwdfn3la7qcmi7oqmgrsvz</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Tanév eseményei</title>
+    <ns>0</ns>
+    <id>87</id>
+    <revision>
+      <id>146</id>
+      <parentid>145</parentid>
+      <timestamp>2018-09-26T04:48:07Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="514">Makkosmária - augusztus vége, szombat
+
+Veni Sancte - vasárnap 15h
+
+Őszi vásár - november, szombat
+
+Kalazanci-nap - november vége, péntek
+
+Adventelő - december
+
+Margit mise - január 20. körül, vasárnap
+
+Farsang - péntek délután
+
+Zeneakadémia - február (régen április volt)
+
+Elsőáldozás - április, szombat-vasárnap
+
+[[Mindszenty-zarándoklat]] - május eleje, péntek-szombat
+
+Ballagás - június 15.
+
+Te Deum - ballagás utáni második vasárnap, 15h
+
+Táborok - Te Deum után, hétfőtől</text>
+      <sha1>tskqdmx0fxr514aswjwvmf2wfyj6da3</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Iskolamise</title>
+    <ns>0</ns>
+    <id>88</id>
+    <revision>
+      <id>136</id>
+      <parentid>120</parentid>
+      <timestamp>2018-09-25T23:07:10Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="294">Hónap ''első'' szerda, 17h, [http://www.varosmajoriplebania.hu Városmajor]
+
+Szülőket, családtagokat is várjuk.
+
+Hagyomány, hogy a gyerekek fejenként 200 Ft-tal (régebben 100 Ft-tal) támogatnak egy (?) kárpátaljai óvodát (melyiket?), ezt a pénzt a mise napjára (?) kell behozni.</text>
+      <sha1>hp9lwsy16vu9q93p03yjx99aqq5rqxo</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Leendő-elsősöknek</title>
+    <ns>0</ns>
+    <id>89</id>
+    <revision>
+      <id>123</id>
+      <parentid>122</parentid>
+      <timestamp>2018-09-25T22:10:00Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="340">Bemutató óra a leendő elsősök szülei részére. Külön szokott lenni azoknak, akiknek már jár a PaSába gyermekük, és akiknek még nem. - ''november''
+
+&quot;Ismerkedés&quot;, erre a szülők, gyerekek együtt jönnek, a szülők tájékoztatón vesznek részt, a gyerekek a tanítónénikkel játszanak, ismerkednek. - ''március eleje''</text>
+      <sha1>4wm2pjvd5lwy9o33w2luvlshi6vcur2</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Szerkesztési-szabályok</title>
+    <ns>0</ns>
+    <id>90</id>
+    <revision>
+      <id>157</id>
+      <parentid>152</parentid>
+      <timestamp>2018-09-26T08:07:42Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="415">Csak tömören. Egy oldal ideális hossza 1-2 bekezdés.
+
+Ha valami egy másik honlapon (pl. a [http://www.pannoniasacra.hu PaSa honlapján]) megtalálható, akkor ne másold át, ne vedd át, hanem linkeld. Még jobb: foglald össze egy mondatban és linkeld.
+
+Maradandó infókat közöljünk, ami legalábbis több éven át érvényes.
+
+Az oldalak nevében szóköz ne legyen, helyette kötőjelet használjunk.</text>
+      <sha1>3y56t7lgt7e0bjs18sb2kdesjs3jh1g</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Levelezőlista</title>
+    <ns>0</ns>
+    <id>92</id>
+    <revision>
+      <id>135</id>
+      <parentid>134</parentid>
+      <timestamp>2018-09-25T23:04:13Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="432">Van közös levelezőlista a PaSa közösségének. Érdemes feliratkozni.
+
+címe: ps kukac lev kötőjel lista pont hu
+
+Gere Gyuri bácsi kezeli, a PaSa előző és egyben alapító igazgatója.
+
+(Pontosan mi is a szokásos módja/menete a feliratkozásnak?)
+
+Közérdekű hirdetések, adok-veszek, lakáskiadás, oktatás, gyerekvigyázás általában a téma. A felkínált dolgok gyakran 1-2 órán belül gazdára találnak. :)</text>
+      <sha1>qvjiuzos6zigpgdzodsdzj51qnxr0tl</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Reggeli-ima</title>
+    <ns>0</ns>
+    <id>93</id>
+    <revision>
+      <id>139</id>
+      <parentid>138</parentid>
+      <timestamp>2018-09-25T23:10:52Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="140">7:48-8:00-ig (kb.)
+
+Várjuk rá a szülőket is.
+
+A 7:45-ös csengő után ''silentium'', azaz elcsendesedés, mindenkinek (szülőknek is).</text>
+      <sha1>b21zdzutn0uwtzg6zyll9gjiwl0bz4l</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Alapítvány</title>
+    <ns>0</ns>
+    <id>94</id>
+    <revision>
+      <id>142</id>
+      <parentid>141</parentid>
+      <timestamp>2018-09-25T23:14:56Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="167">A PaSát a Budai Katolikus Iskola Alapítvány (BKI) támogatja.
+
+[http://www.pannoniasacra.hu/index.php?option=com_content&amp;view=article&amp;id=70&amp;Itemid=499 számlaszám]</text>
+      <sha1>pbo58ufullnb0hh9isl69s3340hyq74</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Mindszenty-zarándoklat</title>
+    <ns>0</ns>
+    <id>95</id>
+    <revision>
+      <id>158</id>
+      <parentid>149</parentid>
+      <timestamp>2018-09-26T08:09:33Z</timestamp>
+      <contributor>
+        <username>Sass.balint</username>
+        <id>37016254</id>
+      </contributor>
+      <text xml:space="preserve" bytes="70">[http://www.mindszentyzarandoklat.hu Mindszenty zarándoklat honlapja]</text>
+      <sha1>3ons1yoe15djjv02abatydnuvwt0m8a</sha1>
+    </revision>
+  </page>
+</mediawiki>

@@ -1,1 +1,1 @@
-[[PaSa wiki]]
+[[PaSa wiki]] nyitólap

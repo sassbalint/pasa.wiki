@@ -23,7 +23,9 @@ az iskola szokásait, hagyományait az új családokkal.
 A sulis közösség minden tagját biztatjuk,
 hogy bővítse, javítsa ezt a "tudásbázist".
 
-start: 2018.09.25. -- költözés a wikia.com-ról a github-ra: 2019.06.16.
+start: 2018.09.25.
+-- költözés a wikia.com-ról a github-ra
+(kényelmesebb és nincs reklám!): 2019.06.16.
 
 # Szerkesztés
 

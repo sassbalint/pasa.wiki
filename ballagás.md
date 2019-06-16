@@ -9,18 +9,18 @@ a hozzátartozók a folyosókon állnak
 
 10:50 hozzátartozók a templomban
 
-11:00 liturgia a templomban, szülői áldás az oltárnál
+11:00 ballagók érkeznek, liturgia a templomban, szülői áldás az oltárnál
 
 (pihenés @ Simándy-terem)
 
-12:00 tánc az udvaron (keringő és palotás),
+12:00 tánc az udvaron (keringő és palotás)
 
 12:20 a segítő munkatársak köszöntése az uvaron
 
-12:30 agapé és vetítés az aulában a hozzátartozóknak
+kb. 12:30 agapé és vetítés az aulában a hozzátartozóknak
 (pihenés @ Simándy-terem)
 
 14:00 az A osztály műsora az aulában, majd a B osztály műsora az aulában
 
-elpakolás
+kb. 15:00 elpakolás
 

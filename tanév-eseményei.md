@@ -18,7 +18,7 @@ Elsőáldozás - április, szombat-vasárnap
 
 [Mindszenty-zarándoklat](http://www.mindszentyzarandoklat.hu) - május eleje, péntek-szombat
 
-Ballagás - június 15.
+[[ballagás]] - utsó tanítási nap, június közepe, péntek
 
 Te Deum - ballagás utáni második vasárnap, 15h
 

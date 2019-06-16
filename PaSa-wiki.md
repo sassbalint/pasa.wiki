@@ -44,7 +44,7 @@ Szerkesztéshez kéretik:
 
 * XXX B. Kati néni-féle anyag (nyilvános lehet?)
 * XXX elsőáldozás cucc
-* XXX ballagás cucc
+* XXX ballagás cucc -- kezdemény: [[ballagás]]
 * XXX néphagyományok, háromkirály-járás stb. [[évfolyamok feladatai]]hoz
 * XXX projektnapok rendszere, mi helyett mi van, mi kötelező, mi nem
 * XXX [házirend](http://www.pannoniasacra.hu/media/Hazirend2013.pdf),

@@ -33,8 +33,9 @@ Szerkesztéshez kéretik:
 
 1. regisztrálni ide a [github-ra](https://github.com/join);
 2. kérni szerkesztési engedélyt az admintól:
-[`sassbalint`](https://github.com/sassbalint) -- ezt hogyan is kell? XXX
-3. felírni magunkat a [[szerkesztők]] oldalra (vö: user:sass.balint);
+[`sassbalint`](https://github.com/sassbalint)
+emailben: `joker kukac nytud pötty hu`
+3. felírni magunkat a [[szerkesztők]] oldalra;
 4. betartani a [[szerkesztési szabályok]]at. 
 
 [korábbi szerkesztések](https://github.com/sassbalint/pasa/wiki/_history)

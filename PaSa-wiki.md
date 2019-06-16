@@ -32,9 +32,9 @@ start: 2018.09.25.
 Szerkesztéshez kéretik:
 
 1. regisztrálni ide a [github-ra](https://github.com/join);
-2. kérni szerkesztési engedélyt az admintól:
-[`sassbalint`](https://github.com/sassbalint)
-emailben: `joker kukac nytud pötty hu`
+2. kérni szerkesztési engedélyt az admintól emailben:
+[`sassbalint`](https://github.com/sassbalint) --
+`joker kukac nytud pötty hu`
 3. felírni magunkat a [[szerkesztők]] oldalra;
 4. betartani a [[szerkesztési szabályok]]at. 
 

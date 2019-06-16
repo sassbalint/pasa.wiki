@@ -8,7 +8,7 @@ beírjuk, betesszük az infót.
 2. Erre a lapra felírjuk kérdést, hátha valaki utánajár,
 és felteszi a választ. :)
 Teendő: belépés, jobb fent *Edit*, hozzáírni az oldal eddigi tartalmához
-az új kérdést simán szövegesen, utána lent "Save Page". 
+az új kérdést simán szövegesen, utána lent *Save Page*. 
 
 ---
 

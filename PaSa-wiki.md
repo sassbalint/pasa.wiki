@@ -4,7 +4,7 @@ suli wiki oldala, tudásbázisa! :)
 # Tartalom
 
 * LINK:{leendő elsősöknek}
-* LINK:{évfolyamok feladatai}
+* [[évfolyamok feladatai]]
 * LINK:{tanév eseményei}
 * LINK:{reggeli ima}
 * LINK:{iskolamise}
@@ -40,7 +40,7 @@ Szerkesztéshez kéretik:
 * XXX B. Kati néni-féle anyag (nyilvános lehet?)
 * XXX elsőáldozás cucc
 * XXX ballagás cucc
-* XXX néphagyományok, háromkirály-járás stb. LINK:{évfolyamok feladatai}hoz
+* XXX néphagyományok, háromkirály-járás stb. [[évfolyamok feladatai]]hoz
 * XXX projektnapok rendszere, mi helyett mi van, mi kötelező, mi nem
 * XXX [házirend](http://www.pannoniasacra.hu/media/Hazirend2013.pdf),
 [együttműködési nyilatkozat](http://www.pannoniasacra.hu/doksik/egyuttmuk.pdf)

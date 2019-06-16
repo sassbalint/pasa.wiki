@@ -1,22 +1,22 @@
-Ez itt a *PaSa wiki* a [Pannonia Sacra](http://pannoniasacra.hu)
-suli wiki oldala, tudásbázisa! :)
+Ez itt a *PaSa wiki* a [Pannonia Sacra suli](http://pannoniasacra.hu)
+információs oldala! :)
 
 # Tartalom
 
-* LINK:{leendő elsősöknek}
+* [[leendő elsősöknek]]
 * [[évfolyamok feladatai]]
-* LINK:{tanév eseményei}
-* LINK:{reggeli ima}
-* LINK:{iskolamise}
-* LINK:{levelezőlista}
-* LINK:{alapítvány}
+* [[tanév eseményei]]
+* [[reggeli ima]]
+* [[iskolamise]]
+* [[levelezőlista]]
+* [[alapítvány]]
 
 LINK:{kérdések}
 
 # Küldetés
 
 Itt fogjuk gyűjtögetni az infókat a
-[Pannonia Sacra suliról](http://pannoniasacra.hu),
+[Pannonia Sacra suli](http://pannoniasacra.hu)ról,
 elsősorban abból a célból, hogy megismertessük
 az iskola szokásait, hagyományait az új családokkal.
 

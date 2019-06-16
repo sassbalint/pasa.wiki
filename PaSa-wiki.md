@@ -11,7 +11,7 @@ információs oldala! :)
 * [[levelezőlista]]
 * [[alapítvány]]
 
-LINK:{kérdések}
+[[kérdések]]
 
 # Küldetés
 
@@ -32,8 +32,10 @@ start: 2018.09.25.
 Szerkesztéshez kéretik:
 
 1. regisztrálni ide a [github-ra](https://github.com/join);
-2. felírni magunkat a [[szerkesztők]] oldalra (vö: user:sass.balint);
-3. betartani a LINK:{szerkesztési szabályok}at. 
+2. kérni szerkesztési engedélyt az admintól:
+[`sassbalint`](https://github.com/sassbalint) -- ezt hogyan is kell? XXX
+3. felírni magunkat a [[szerkesztők]] oldalra (vö: user:sass.balint);
+4. betartani a [[szerkesztési szabályok]]at. 
 
 [korábbi szerkesztések](https://github.com/sassbalint/pasa/wiki/_history)
 

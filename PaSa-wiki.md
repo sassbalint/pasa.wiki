@@ -51,4 +51,5 @@ Szerkesztéshez kéretik:
 [együttműködési nyilatkozat](http://www.pannoniasacra.hu/doksik/egyuttmuk.pdf)
 -- alkalmas helyre linkelni!
 * XXX esetleg GYIK az SzMK-n sokadszor elhangzó, nagy múltra visszatekintő kérdésekből :) 
+* XXX [ebéd-kalkulátor](https://sassbalint.github.io/pasa_ebed) beillesztése
 

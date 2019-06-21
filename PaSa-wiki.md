@@ -19,13 +19,10 @@ Itt fogjuk gyűjtögetni az infókat a
 [Pannonia Sacra suli](http://pannoniasacra.hu)ról,
 elsősorban abból a célból, hogy megismertessük
 az iskola szokásait, hagyományait az új családokkal.
+Cél az új családok "beavatása".
 
 A sulis közösség minden tagját biztatjuk,
 hogy bővítse, javítsa ezt a "tudásbázist".
-
-start: 2018.09.25.
--- költözés a wikia.com-ról a github-ra
-(kényelmesebb és nincs reklám!): 2019.06.16.
 
 # Szerkesztés
 
@@ -39,6 +36,12 @@ Szerkesztéshez kéretik:
 4. betartani a [[szerkesztési szabályok]]at. 
 
 [korábbi szerkesztések](https://github.com/sassbalint/pasa/wiki/_history)
+
+# Hírek
+
+* 2019.06.16. költözés a wikia.com-ról a github-ra:
+kényelmesebb és nincs reklám!
+* 2018.09.25. start
 
 # TODO
 

@@ -3,6 +3,8 @@ információs oldala! :)
 
 # Tartalom
 
+* [[ballagás]] -- **új!**
+
 * [[leendő elsősöknek]]
 * [[évfolyamok feladatai]]
 * [[tanév eseményei]]

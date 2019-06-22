@@ -3,7 +3,7 @@ információs oldala! :)
 
 # Tartalom
 
-* [[ballagás]] -- **új!**
+**új!** [[ballagás]]
 
 * [[leendő elsősöknek]]
 * [[évfolyamok feladatai]]

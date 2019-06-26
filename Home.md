@@ -1,1 +1,1 @@
-vvv Katt! vvv
+[[Katt!|PaSa wiki]]

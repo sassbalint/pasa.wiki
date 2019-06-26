@@ -41,6 +41,7 @@ Szerkesztéshez kéretik:
 
 # Hírek
 
+* 2019.06.26. nagy örömmel köszöntöm első szerkesztőtársamat, [[Jeney Attilát|szerkesztők]]! :)
 * 2019.06.16. költözés a wikia.com-ról a github-ra:
 kényelmesebb és nincs reklám!
 * 2018.09.25. start

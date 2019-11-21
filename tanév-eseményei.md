@@ -2,7 +2,7 @@ Makkosmária - augusztus vége, szombat
 
 Veni Sancte - vasárnap 15h
 
-[[őszi-vásár]] - november, szombat
+[[őszi vásár]] - november, szombat
 
 Kalazanci-nap - november vége, péntek
 

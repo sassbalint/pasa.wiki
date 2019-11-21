@@ -8,6 +8,8 @@ információs oldala! :)
 * [[leendő elsősöknek]]
 * [[évfolyamok feladatai]]
 * [[tanév eseményei]]
+  * [[őszi vásár]]
+  * [[ballagás]] 
 * [[reggeli ima]]
 * [[iskolamise]]
 * [[levelezőlista]]

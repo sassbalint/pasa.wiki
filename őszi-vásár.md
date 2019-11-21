@@ -1,13 +1,12 @@
 # személyes tippek, tapasztalatok egy anyukától (2019-ből)
 
-1. az előkészületek a közös illetve otthoni kézműves feladatok és portékák
-készítésével, a licitre készülő osztályportéka elkészítésével indulnak. Ne
-felejtsük, hogy a papírdobozok hajtogatásán kívül még majd bele is kell tegyünk
-valamit, de erről majd Bea biztosan ír később. A levél végén írok arról, hogy
+1. Az előkészületek a közös illetve otthoni kézműves feladatok és portékák
+készítésével, a licitre készülő osztályportéka elkészítésével indulnak.
+A levél végén írok arról, hogy
 milyen saját készítésű, egyéni portékák szoktak lenni az én tapasztalataim
 szerint, hátha valaki még ihletre, ötletre vár.
 2. Az otthon készített portékákat és a licitre készült tárgyakat is a vásár
-előtti napra (nov. 22. péntekre) kell behozni az osztályba (ha jól tudom).
+előtti napra (péntekre) kell behozni az osztályba.
 3. Aznap délután 2 szülő (aki beírta magát a google naptárban erre a feladatra)
 bejön az osztályba, átnézi, feliratozza, 'szortírozza', beárazza a termékeket
 (nem egyesével, hanem általában csak készítenek összehajtott papírlapokra
@@ -72,7 +71,7 @@ leadta, Petra néni ezt felírta, és ha megvették az eladó által kért össz
 ruhát, akkor a vásár végén Petra néni odaadta az illetőnek azt a pénzt. Ha
 viszont nem talált gazdára, akkor a bazárhoz hasonlóan a tulajdonosnak haza
 kellett vinnie a ruhát a vásár végén.)
-6. amiről talán még nem volt szó, de majd biztos írják a többiek pontosan, de
+6. amiről talán még nem volt szó,
 szombaton reggel egy tálca süteménnyel és némi üdítővel kell érkezni
 családonként, ami legyen névvel ellátva (és a megfelelő büfében történő
 leadáskor is mondjátok a gyermek nevét/osztályát). ha pedig speciális - pl.
@@ -84,7 +83,7 @@ minden család próbáljon mennyiségben annyi ételt és italt hozni, amennyit 
 vendégei) elfogyasztanak.
 7. igazából bármikor lehet érkezni és távozni (kivéve a család által vállalt
 feladatot, amikor muszáj itt kell lenni). (az utolsó portéka árusnak a megmaradt
-portékákat, terítőket el kell pakolnia, 12-13 óra körül, a portékák fogyásától
+portékákat, terítőket el kell pakolnia, 13 óra körül, a portékák fogyásától
 és az érdeklődéstől függően, meg kell számolnia, és címletenként csoportosítania
 kell a befolyt összeget, és összesítenie kell ezt egy papíron, majd le kell adja
 a titkárságon a pénzt és az összesítő papírt. Ezt akár a vásári pénz kezelője is

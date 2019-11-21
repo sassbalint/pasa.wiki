@@ -60,4 +60,7 @@ kényelmesebb és nincs reklám!
 -- alkalmas helyre linkelni!
 * XXX esetleg GYIK az SzMK-n sokadszor elhangzó, nagy múltra visszatekintő kérdésekből :) 
 * XXX [ebéd-kalkulátor](https://sassbalint.github.io/pasa_ebed) beillesztése
-
+* XXX mely eseményekre várja a suli a szülőket is
+* XXX M.A-féle anyag S.K. leveléből (2019.04.14.)
+* XXX reggeli ima anyag S.K. leveléből (2019.04.14.)
+* XXX K.M-féle anyag S.K. leveléből (2019.04.14.)

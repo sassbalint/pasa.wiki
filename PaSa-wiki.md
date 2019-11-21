@@ -3,7 +3,7 @@ információs oldala! :)
 
 # Tartalom
 
-**új!** [[ballagás]]
+**új!** [[őszi vásár]]
 
 * [[leendő elsősöknek]]
 * [[évfolyamok feladatai]]

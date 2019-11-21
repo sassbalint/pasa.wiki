@@ -1,12 +1,12 @@
 # személyes tippek, tapasztalatok egy anyukától (2019-ből)
 
-1. Az előkészületek a közös illetve otthoni kézműves feladatok és portékák
+1. Az előkészületek a közös illetve otthoni kézműves feladatok és **portékák**
 készítésével, a licitre készülő osztályportéka elkészítésével indulnak.
 A levél végén írok arról, hogy
 milyen saját készítésű, egyéni portékák szoktak lenni az én tapasztalataim
 szerint, hátha valaki még ihletre, ötletre vár.
 2. Az otthon készített portékákat és a licitre készült tárgyakat is a vásár
-előtti napra (péntekre) kell behozni az osztályba.
+előtti napra **(péntekre)** kell behozni az osztályba.
 3. Aznap délután 2 szülő (aki beírta magát a google naptárban erre a feladatra)
 bejön az osztályba, átnézi, feliratozza, 'szortírozza', beárazza a termékeket
 (nem egyesével, hanem általában csak készítenek összehajtott papírlapokra
@@ -15,10 +15,10 @@ lehet helyezni. Az árusításhoz a termet is elő kell készíteni - asztalok
 elrendezése, terítő, stb. Nem biztos, hogy a mi osztálytermünkben árulunk majd
 saját terméket, ezt meg fogják mondani nekünk majd időben, ebben az esetben a
 portékákat is majd át kell hordani abba a terembe még előző este, ahol árusítjuk
-őket. ez a feladata azoknak, akik a péntek délutáni pakolást/előkészítést
+őket. ez a feladata azoknak, akik a **péntek délutáni pakolást/előkészítést**
 vállalják ketten.)
 4. Szintén még pénteken reggel a licitre az osztályok által készített nagy
-osztályportékák (nálunk az adventi naptár) is mind leadásra kerülnek a
+**osztályportékák** (nálunk az adventi naptár) is mind leadásra kerülnek a
 titkárságon, és ki lesznek állítva az aulában már délután - érdemes megnézni
 őket, hogy ha valami nagyon tetszik valakinek, akkor esetleg vastag borítékkal
 érkezzen másnap a licitre. (tényleg előfordul, hogy teljesen kiszámíthatatlan
@@ -29,41 +29,41 @@ előfordul, hogy ha nagyon jól sikerül egy-egy osztályportéka, vagy olyan a
 tárgy, amire amúgy is szüksége lenne az osztálynak, vagy ami a készítők szívéhez
 nőtt nagyon, akkor néhány szülő önkéntes alapon elkezd összeadni pénzt, hogy
 esetleg a liciten az osztály számára közösen vegyék meg azt.)
-5. Szombaton 9 órától lehet jönni, a felnőttek/vendégek (mert ismerősöket is
-lehet hívni) kabátját a földszinti ruhatárba lehet betenni (ez az osztálytermünk
+5. **Szombaton 9 órától** lehet jönni, a felnőttek/vendégek (mert ismerősöket is
+lehet hívni) kabátját a földszinti **ruhatár**ba lehet betenni (ez az osztálytermünk
 közelében szokott lenni, a gyerekek a szokásos ruhás szekrénybe tehetik a
 kabátjukat). hatalmas vásári forgatag várható (érdemes kosárkát, bevásárlótáskát
 hozni):
-  - lesz játszóház (amiben feladatot kell vállalnia pár szülőnek a mi
+  - lesz **játszóház** (amiben feladatot kell vállalnia pár szülőnek a mi
 osztályunkból is a táblázatba való feliratkozással, igazából csak a játékok
 felügyelése, esetleg a jutalmak kiosztása lesz a feladatuk a vállalt
 időintervallumban, illetve lesz talán játszóház előkészítő illetve utána
 elpakoló feladat is.)
   - sok teremben az alsós osztályok (diákok, tanárok és szülők) által készített
-portékákat fogják árusítani (ezt is csak a táblázatba feliratkozók végezhetik a
+**portékák**at fogják árusítani (ezt is csak a táblázatba feliratkozók végezhetik a
 vállalt időintervallumban majd, ennek kapcsán talán az első árusítónak vagy a
 vásári pénz kezelőjének praktikus pénteken reggel a titkárságon aprópénzt
 váltania, ami hasznos lehet a visszaadásban, főleg a vásár elején, amikor gondot
 okozhat, ha valaki tízezressel fizetne egy 200 Ft-os portékákért, erre mondjuk
 érdemes vásárlóként nekünk is gondolni, és nem húszezresekkel nekivágni a
 vásárnak).
-  - lesz kölyökmozi
-  - van műszaki bazár (ahova lehet hozni mindenféle használt műszaki és egyéb
+  - lesz **kölyökmozi**
+  - van **műszaki bazár** (ahova lehet hozni mindenféle használt műszaki és egyéb
 terméket, ez sok esetben bizományi alapon működik, és a vételár teljes egésze
 vagy jelentős része azé lesz, aki a terméket hozta (de erről majd Mezey Ferenc,
 a bazár szervezője biztos ír köremailt, és fontos megjegyezni, hogy a nem
 eladott tárgyakért a gazdájuknak szombat délután jelentkezniük kell)
-  - a program/vásári árusítás végén vannak csoportos sportversenyek a
+  - a program/vásári árusítás végén vannak csoportos **sportverseny**ek a
 tornateremben (uszoda fölött, másik épületben, az alagsoron keresztül lehet oda
 átmenni)
-  - gyakorlatilag folyamatosan van büfé, teázó, cukrászda-kávéző, és adott
-időintervallumokban lesz goffrizó (idén ez lehet, hogy palacsintázó), pizzázó
+  - gyakorlatilag folyamatosan van **büfé, teázó, cukrászda-kávézó,** és adott
+időintervallumokban lesz **goffrizó** (idén ez lehet, hogy palacsintázó), **pizzázó**
 (ezek az alagsorban, első és második emeleten különféle termekben találhatók, és
 felsős osztályok üzemeltetik és készítik őket). az alagsori étkezőben levő
 büfében általában van hidegkonyhai étel is (fasírt, franciasaláta), tehát aki
-12-13 óráig vagy tovább marad, az elég jutányos áron meg tud itt vagy a
+13 óráig vagy tovább marad, az elég jutányos áron meg tud itt vagy a
 pizzázóban ebédelni a családjával.
-  - Lesz a vicces licit/árverés az aulában adott időpontban, amit meg lehet nézni.
+  - Lesz a vicces licit/**árverés** az aulában adott időpontban, amit meg lehet nézni.
   - (Tavaly volt ünneplőruha börze a néptánc teremben. itt lehetett pruszlikot,
 fehér inget, fekete ünneplő nadrágot, stb. venni. Ez is a műszaki bazárhoz
 hasonlóan működött, bizományi jelleggel, tehát akinek volt kinőtt pruszlikja, az
@@ -72,14 +72,14 @@ ruhát, akkor a vásár végén Petra néni odaadta az illetőnek azt a pénzt. 
 viszont nem talált gazdára, akkor a bazárhoz hasonlóan a tulajdonosnak haza
 kellett vinnie a ruhát a vásár végén.)
 6. amiről talán még nem volt szó,
-szombaton reggel egy tálca süteménnyel és némi üdítővel kell érkezni
+szombaton reggel étellel, itallal kell érkezni
 családonként, ami legyen névvel ellátva (és a megfelelő büfében történő
 leadáskor is mondjátok a gyermek nevét/osztályát). ha pedig speciális - pl.
 gluténmentes, laktózmentes, stb. - a sütemény, akkor azt is feliratozni kell.
-Édes/sós süti helyett fasírt, falafel, kukoricasaláta, tehát másféle, ebédnek
+Lehet fasírt, falafel, saláta, szendvics, édes/sós süti, bármi ebédnek
 való, de elálló, melegítést/főzést nem igénylő, tehát alapvetően hidegkonyhás
 étel is jöhet (az alagsori büfé számára). az általános tanács itt az, hogy
-minden család próbáljon mennyiségben annyi ételt és italt hozni, amennyit ő (és
+minden család próbáljon mennyiségben annyi **ételt és italt hozni,** amennyit ő (és
 vendégei) elfogyasztanak.
 7. igazából bármikor lehet érkezni és távozni (kivéve a család által vállalt
 feladatot, amikor muszáj itt kell lenni). (az utolsó portéka árusnak a megmaradt

@@ -1,4 +1,4 @@
-1. ?
+1. balázsolás
 2. elsőáldozásnál segít, lucázás, háromkirály-járás
 3. elsőáldozás, villőzés-kiszézés
 4. ?
